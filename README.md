@@ -51,7 +51,7 @@ Alongside cybersecurity, I am also developing solid software engineering skills 
 
 I document my learning through practical projects, labs, and write-ups.
 
-Portfolio: [lafkiar-rachid.vercel.app](https://lafkiar-rachid.vercel.app/)
+Portfolio: [lafkiar-rachid1.vercel.app](https://lafkiar-rachid1.vercel.app/)
 
 Main topics: web vulnerability analysis, network traffic inspection, CTF write-ups, and security-oriented tool development.
 
@@ -93,7 +93,7 @@ Cybersecurity Program — In Progress
 
 LinkedIn: [linkedin.com/in/rachid-lafkiar-94ab61370](https://www.linkedin.com/in/rachid-lafkiar-94ab61370/)  
 Email: rachid.lafkiar1@gmail.com  
-Portfolio: [lafkiar-rachid.vercel.app](https://lafkiar-rachid.vercel.app/)
+Portfolio: [lafkiar-rachid1.vercel.app](https://lafkiar-rachid1.vercel.app/)
 
 ---
 
