@@ -31,7 +31,9 @@ Alongside cybersecurity, I am also developing solid software engineering skills 
 </p>
 
 <p align="center">
-	<img src="https://github-readme-activity-graph.vercel.app/graph?username=lafkiar-rachid1&theme=react-dark&hide_border=true" alt="Contribution Graph" />
+  <img width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=lafkiar-rachid1&theme=tokyo-night&hide_border=true"
+    alt="Contribution Graph" />
 </p>
 
 ---
